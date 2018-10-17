@@ -15,7 +15,7 @@ This section assumes that use Git through the command window.
 2. *Pull* your collaborators' changes next by typing `git pull`. The first time that you do so you will have to configure your username, login credentials and the URL of the remote (https://github.com/andres-jurado/review-drugs/).
 3. If there were any conflicts in 2 Git will help you solve them.
 4. *Commit* your changes briefly describing what you did. If possible reference your commit to an existing issue, e.g., "this fixes #66". Commit by typing `git commit -a -m "some message"`.
-5. If your commit includes new code to the master file (review_drugs.do) check that your changes don't break anything by building the project with `project review_drugs , build`. If your changes don't include new code to the master file you can ignore this step.
+5. If your commit includes new code to the master file (`review_drugs.do`) check that your changes don't break anything by building the project with `project review_drugs , build`. If your changes don't include new code to the master file you can ignore this step.
 6. *Push* your commit(s) by typing `git push`.
 
 A dofile that you can use as an example is `./source/clean/clean_jstor_matchmaker.do`.
