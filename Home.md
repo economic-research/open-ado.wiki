@@ -1,1 +1,1 @@
-This repository will contain a collection of user contributed to dofiles to streamline joint work.
+This repository will contain a collection of user contributed to dofiles to streamline joint work. This Wiki was original written for a project called `review-drugs`, but its Wiki applies to all kinds of projects
