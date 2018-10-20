@@ -2,7 +2,6 @@
 1. Write in the preamble `cd "../../"`. project functionality automatically switches the working directory to where the dofile is hosted. Thus, we need to switch two directories up to reach the root folder.
 2. Make sure that you're only using paths relative to the root directory. The root directory is the directory where *review_drugs.do* is located.
 3. Make sure that dofile uses `psave` or `puse` functionality whenever possible.
-4. Make sure that the ado files in your ado folder are up to date with `./source/ado`. If they are not, manually copy-paste from ./source/ado to your personal ado folder and type in STATA command window `discard`.
 
 ### Further check your code
 1. If your code creates new data make sure that it's only stored in review-drugs-misc/constructed. If you create new data use `psave` functionality.
