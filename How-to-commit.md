@@ -1,4 +1,3 @@
-### Commiting
 This section assumes that use Git through the command window/terminal.
 
 1. *Stash* your changes by navigating through the source directory and typing `git add .`
