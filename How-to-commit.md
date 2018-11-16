@@ -1,5 +1,7 @@
 This section assumes that use Git through the command window/terminal.
 
+Step 0: If you haven't done it already, `clone` the repository: `git clone https://github.com/economic-research/open-ado.git`
+
 1. *Stash* your changes by navigating through the source directory and typing `git add .`
 2. *Checkout* to a new branch with `git checkout -b name-of-new-branch`. *name-of-branch* should be indicative of what you intend to accomplish with your code. E.g., *bug-fixes-main*
 3. *Commit* your changes briefly describing what you did. Commit by typing `git commit -a -m "some message"`. If possible reference your commit to an existing issue, e.g., "this fixes #66"
