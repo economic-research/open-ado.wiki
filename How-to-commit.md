@@ -1,20 +1,10 @@
-### Check code to commit
-1. Write in the preamble `cd "../../"`. project functionality automatically switches the working directory to where the dofile is hosted. Thus, we need to switch two directories up to reach the root folder.
-2. Make sure that you're only using paths relative to the root directory. The root directory is the directory where *review_drugs.do* is located.
-3. Make sure that dofile uses `psave` or `puse` functionality whenever possible.
-
-### Further check your code
-1. If your code creates new data make sure that it's only stored in review-drugs-misc/constructed. If you create new data use `psave` functionality.
-2. Before trying to compile the entire project with `project review_drugs , build`, check that your code runs independently.
-
 ### Commiting
-This section assumes that use Git through the command window.
+This section assumes that use Git through the command window/terminal.
 
 1. *Stash* your changes by navigating through the source directory and typing `git add .`
-2. *Pull* your collaborators' changes next by typing `git pull`. The first time that you do so you will have to configure your username, login credentials and the URL of the remote (https://github.com/andres-jurado/review-drugs/).
-3. If there were any conflicts in 2 Git will help you solve them.
-4. *Commit* your changes briefly describing what you did. If possible reference your commit to an existing issue, e.g., "this fixes #66". Commit by typing `git commit -a -m "some message"`.
-5. If your commit includes new code to the master file (`review_drugs.do`) check that your changes don't break anything by building the project with `project review_drugs , build`. If your changes don't include new code to the master file you can ignore this step.
-6. *Push* your commit(s) by typing `git push`.
-
-A dofile that you can use as an example is `./source/clean/clean_jstor_matchmaker.do`.
+2. *Checkout* to a new branch with `git checkout -b name-of-new-branch`. *name-of-branch* should be indicative of what you intend to accomplish with your code. E.g., *bug-fixes-main*
+3. *Commit* your changes briefly describing what you did. Commit by typing `git commit -a -m "some message"`. If possible reference your commit to an existing issue, e.g., "this fixes #66"
+4. *Push* your commit(s) with `git push --set-upstream origin name-of-branch`. After the first time pushing to a new branch you don't need to specify an upstream branch. You can simply type `git push`
+5.  If you still need to add or modify code repeat 3-4 as many times as necessary. 
+6. Once you're satisfied with your code go to GitHub's web interface and submit a `pull request` to `master`
+7. Once your `pull request` has been accepted it becomes part of `master`. You can switch to your local `master` branch with `git checkout master` and get the newest code with `git pull`
