@@ -19,4 +19,4 @@ We always order folder in the following manner: the code repository is always **
 Location of data: C:\Users\johndoe\Google Drive\my-shinny-project-data\
 Location of code: C:\Users\johndoe\Google Drive\Codes\my-shinny-project-codes\
 
-Note that even if both folders are located in the Google Drive folder only ../../my-shinny-project-data/ is synced across collaborators through Google Drive. my-shinny-project-codes is synced shared through GitHub.
+Note that even if both folders are located in the Google Drive folder only ../../my-shinny-project-data/ is synced across collaborators through Google Drive. my-shinny-project-codes is shared through GitHub only.
