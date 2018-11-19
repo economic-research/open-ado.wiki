@@ -1,4 +1,4 @@
-## Importance
+## Why folder structure?
 
 Following a standard folder structure is necessary to work with a team. Because everyone's folder structure look differently we defined everything based on relative paths: the relative position with respect to the root directory (the directory that contains the code in a repository)
 
