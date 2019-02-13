@@ -9,3 +9,5 @@ Step 0: If you haven't done it already, `clone` the repository: `git clone https
 5.  If you still need to add or modify code repeat 3-4 as many times as necessary. 
 6. Once you're satisfied with your code go to GitHub's web interface and submit a `pull request` to `master`
 7. Once your `pull request` has been accepted it becomes part of `master`. You can switch to your local `master` branch with `git checkout master` and get the newest code with `git pull`
+
+You can always get a report of the status of the repository by typing `git status`
