@@ -4,9 +4,13 @@ If you're just starting wit Git(Hub) this is a good [introduction](https://www.h
 
 ## Installing Git
 
-On a Debian-based **Linux** distribution you can install Git from the command line with:
+On a Debian-based **Linux** distribution you can install git from the command line with:
 
 `sudo apt install git`
+
+On an RPM based distribution you may be able to install git with:
+
+`sudo dnf install git`
 
 On **Windows** there are 3 ways to do it:
 
