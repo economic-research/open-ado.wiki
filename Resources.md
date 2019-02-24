@@ -1,6 +1,6 @@
 Git/GitHub
-- [Basic troubleshooting in Git](https://ohshitgit.com/)
-- [Common troubleshooting of Git](https://www.codementor.io/citizen428/git-tutorial-10-common-git-problems-and-how-to-fix-them-aajv0katd)
+
+- [Common troubleshooting of Git](https://www.codementor.io/citizen428/git-tutorial-10-common-git-problems-and-how-to-fix-them-aajv0katd) and [this](https://ohshitgit.com/)
 - [Beginner's guide to contributing to a GitHub project](https://akrabat.com/the-beginners-guide-to-contributing-to-a-github-project/)
 - [A successful branching model](https://nvie.com/posts/a-successful-git-branching-model/)
 - [Best practices on commiting on Git](https://tbaggery.com/2008/04/19/a-note-about-git-commit-messages.html)
