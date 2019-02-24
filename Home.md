@@ -8,7 +8,7 @@ On a Debian-based **Linux** distribution you can install git from the command li
 
 `sudo apt install git`
 
-On an RPM based distribution you may be able to install git with:
+On an RPM-based **Linux** distribution you may be able to install git with:
 
 `sudo dnf install git`
 
