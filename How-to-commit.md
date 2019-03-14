@@ -12,3 +12,4 @@ Step 0: If you haven't done it already, `clone` the repository: `git clone https
 
 Tips:
 1. You can always get a report of the status of the repository by typing `git status`
+2. git offer auto-complete, typically with using `TAB` 
