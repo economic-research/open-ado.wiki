@@ -8,3 +8,4 @@
 8. `git checkout name-of-branch`: switches to a given branch
 9. `git checkout name-of-commit`: switches to a given commit _within_ the same branch
 10. `git checkout -b name-of-new-branch`: creates a new branch and switches to it. If you have changes that have not been staged, you can add them with `git add .` first. 
+11. `git log`: provides a history of commits
